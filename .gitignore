@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Logs and PIDs
+*.log
+/tmp/
+*.pid
+
+# Editor/IDE
+.idea/
+.vscode/
+.history/
+
+# Python/Node leftovers (just in case)
+node_modules/
+__pycache__/
+*.pyc
+
+# Local models or large binaries (do not commit)
+*.gguf
+/models/
+
+# Rules
+.*/rules/
